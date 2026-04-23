@@ -1,0 +1,146 @@
+/* === RESET GENERAL === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* === LOGO === */
+.logo {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.logo span {
+  margin-left: 8px;
+}
+
+/* === SECCIÓN DE USUARIO === */
+.user-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* === CONTENEDOR PRINCIPAL === */
+.main {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 40px;
+  flex-wrap: wrap;
+  background: linear-gradient(135deg, #5b86e5, #36d1dc);
+  min-height: 100vh;
+}
+
+/* === TABLA DE ASISTENCIA === */
+table {
+  border-collapse: collapse;
+  width: 480px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  overflow: hidden;
+  backdrop-filter: blur(8px);
+}
+
+th,
+td {
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  text-align: center;
+  padding: 10px;
+  color: #000;
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+th {
+  background-color: rgba(255, 255, 255, 0.6);
+  font-weight: bold;
+}
+
+/* === BOTONES DE ASISTENCIA === */
+.asistencia-btn {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+  transition: all 0.2s ease-in-out;
+}
+
+.presente {
+  background-color: #28a745;
+}
+
+.ausente {
+  background-color: #dc3545;
+}
+
+.asistencia-btn:hover {
+  opacity: 0.8;
+}
+
+/* === PANEL DERECHO (QR + CALENDARIO) === */
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-width: 300px;
+  margin-top: 20px;
+}
+
+/* === CUADRO GENERADOR DE QR === */
+.qr-box {
+  background-color: rgba(255, 255, 255, 0.25);
+  width: 250px;
+  height: 250px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: white;
+  font-size: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.qr-box:hover {
+  background-color: rgba(255, 255, 255, 0.4);
+  transform: scale(1.05);
+}
+
+/* === CONTENEDOR DEL CÓDIGO QR === */
+#qrcode {
+  margin-top: 15px;
+}
+
+/* === ENLACE DEL CALENDARIO === */
+.calendar {
+  margin-top: 25px;
+  font-size: 18px;
+  color: white;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.calendar:hover {
+  text-decoration: underline;
+  color: #dfe6ff;
+}
+
+/* === TEXTO INFORMATIVO (OPCIONAL) === */
+.info-text {
+  text-align: center;
+  font-size: 16px;
+  margin-top: 10px;
+  color: white;
+}
+

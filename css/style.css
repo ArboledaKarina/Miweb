@@ -1,0 +1,159 @@
+
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    
+}
+body {
+  background: linear-gradient(120deg, #117ecb, #ffffff);
+  margin: 0%;
+}
+
+
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+  position: relative;
+}
+
+/* Contenido en fila (texto + QR) */
+.contenido {
+  display: flex;
+  align-items: center;
+  gap: 100px;
+}
+
+/* Texto grande ASISTE + */
+.texto h1 {
+  font-size: 100px;
+  margin: 0;
+  color: rgb(57, 74, 135);
+}
+
+.texto span {
+  color: rgb(255, 255, 255);
+  font-weight: 900;
+}
+
+/* QR y textos */
+.qr {
+  text-align: center;
+}
+
+.qr h3 {
+  color: rgb(68, 98, 167);
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.qr img {
+  width: 160px;
+  height: 160px;
+  margin-bottom: 20px;
+}
+
+.info {
+  font-size: 14px;
+  color: #ffffff;
+}
+
+.info a {
+  color: #d1e6ff;
+  text-decoration: none;
+}
+
+.info a:hover {
+  text-decoration: underline;
+}
+
+/* Ícono de WhatsApp en la esquina inferior derecha */
+.whatsapp {
+  position: absolute;
+  bottom: 50px;
+  right: 70px;
+
+}
+
+.whatsapp img {
+  width: 60px;
+  height: 60px;
+  position: fixed;
+
+}
+
+.whatsapp img:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s;
+}
+
+/* Tablet y celulares grandes */
+@media (max-width: 768px) {
+
+  main {
+    height: auto;
+    padding: 50px 0;
+  }
+
+  .contenido {
+    flex-direction: column;   /* Se apilan */
+    gap: 40px;                /* Menos espacio */
+    text-align: center;
+  }
+
+  .texto h1 {
+    font-size: 60px;   /* Reducido */
+  }
+
+  .qr img {
+    width: 130px;
+    height: 130px;
+  }
+
+  .qr h3 {
+    font-size: 16px;
+  }
+
+  .info {
+    font-size: 13px;
+  }
+
+  .whatsapp img {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+/* Celular pequeño */
+@media (max-width: 480px) {
+
+  .texto h1 {
+    font-size: 45px;   /* MÁS pequeño para celulares */
+  }
+
+  .qr img {
+    width: 110px;
+    height: 110px;
+  }
+
+  .qr h3 {
+    font-size: 14px;
+  }
+
+  .contenido {
+    gap: 30px;
+  }
+
+  .info {
+    font-size: 12px;
+  }
+
+  .whatsapp img {
+    width: 45px;
+    height: 45px;
+  }
+}
